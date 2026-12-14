@@ -1,0 +1,10 @@
+name: "FileToLink"
+description: "Turn any file into a link; recipients need no account. Free up to 10 MB, paid plans from $3/month."
+source_url: "https://filetolink.app/"
+category: "Productivity"
+tags:
+  - "freemium"
+  - "web-app"
+icon_url: "https://filetolink.app/apple-icon.png"
+markdown: "## Details\n\nFileToLink turns a file into a link. You upload a file, copy the link and send it; the person who gets it needs no account. Images, video, audio, PDF and plain text open in the page, other files show a download button, and every link has a QR code.\n\n- Runs on: Web app\n- Pricing: Free up to 10 MB (links last 24 hours without an account, and don't expire with a free account); paid plans from $3/month\n\n## Links\n\n- Product: <https://filetolink.app/>\n- Pricing: <https://filetolink.app/pricing>\n"
+updated_at: "2026-12-13 12:00"
