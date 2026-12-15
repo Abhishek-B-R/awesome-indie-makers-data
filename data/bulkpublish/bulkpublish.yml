@@ -1,0 +1,13 @@
+name: "BulkPublish"
+description: "Schedules and publishes social media posts to 15 networks from one calendar, with a shared inbox, comment replies and analytics."
+source_url: "https://www.bulkpublish.com/"
+category: "Marketing & SEO"
+tags:
+  - "freemium"
+  - "scheduling"
+  - "social-media"
+  - "api"
+  - "web-app"
+icon_url: "https://icons.duckduckgo.com/ip3/www.bulkpublish.com.ico"
+markdown: "## Links\n\n- Website: <https://www.bulkpublish.com/>\n- AI Toolkit (MCP server and agent skills, MIT): <https://github.com/azeemkafridi/bulkpublish-ai-toolkit>\n"
+updated_at: "2026-12-15 11:00"
