@@ -1,0 +1,11 @@
+name: "InlineStyle"
+description: "Ad-free cloud hosted in the EU that bundles open-source apps for files, documents, photos, video, music, email, notes, tasks, games and a personal website under one subscription."
+source_url: "https://www.inlinestyle.it/"
+category: "Productivity"
+tags:
+  - "freemium"
+  - "privacy"
+  - "web-app"
+icon_url: "https://icons.duckduckgo.com/ip3/www.inlinestyle.it.ico"
+markdown: "## Details\n\nInlineStyle hosts a set of open-source apps under one account, in the EU (Hetzner, Germany): video (PeerTube), music (Funkwhale), photos (Immich), documents (Collabora Online), file storage (OpenCloud), tasks (Vikunja), notes (Memos), bookmarks (linkding), a knowledge base (Outline), email at @inli.me (Roundcube), browser games with cloud saves and a personal website at username.inli.me. It runs no ads.\n\n- Operator: a small team, through a for-profit company registered in Italy, funded only by subscriptions\n- Open source: the hosted apps are existing open-source projects; InlineStyle's own tools, such as its personal-site generator, are on Codeberg\n\n## Pricing\n\nFreemium. Video, music and games are free with limited access; Full Access costs €2.50 a month after a 15-day free trial.\n\n## Links\n\n- Website: <https://www.inlinestyle.it/>\n- About: <https://www.inlinestyle.it/about.html>\n- Source code: <https://codeberg.org/Inlinestyle>\n"
+updated_at: "2026-12-17 10:00"
