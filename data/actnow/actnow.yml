@@ -1,0 +1,12 @@
+name: "ActNow"
+description: "Native Mac apps for mail, meeting notes, voice input, text to speech and colour picking, with the AI models running on the Mac; two of them are free and open source, the rest are bought once."
+source_url: "https://actnow.dev/"
+category: "AI Tools"
+tags:
+  - "mac-app"
+  - "ai-powered"
+  - "privacy"
+  - "open-source"
+icon_url: "https://actnow.dev/apple-touch-icon.png"
+markdown: "## Details\n\nActNow is a set of native Mac apps that run their speech, language, voice and vision models on the Mac where they can: Inboxly (mail for several accounts, in beta), Pik (menu bar colour picker), Dicta (meeting and recording transcripts with summaries), Refto (reference library, sold on refto.one), and the free AudioSmith (text to speech, voice design, dubbing and music generation) and VoxtMini (voice input in any app).\n\n- Runs on: macOS 15 or later, Apple silicon\n- Operator: ActionNow, LLC, from maker hehehai\n- Open source: AudioSmith (AGPL-3.0) and VoxtMini (Apache-2.0); the paid apps are closed source\n\n## Pricing\n\nAudioSmith and VoxtMini are free. The other apps have a 15-day free trial, then a one-time licence for 2 Macs: Pik $2.99, Inboxly $5.99, Dicta $5.99 (early-bird prices through Dec 31, 2027).\n\n## Links\n\n- Website: <https://actnow.dev/>\n- Pricing: <https://actnow.dev/pricing>\n- AudioSmith: <https://github.com/hehehai/AudioSmith>\n- VoxtMini: <https://github.com/hehehai/VoxtMini>\n"
+updated_at: "2026-12-17 10:00"

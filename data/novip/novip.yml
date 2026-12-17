@@ -1,0 +1,11 @@
+name: "NOVIP"
+description: "Free toolbox of about 100 browser tools for university students, for PDFs, ID photos, images, spreadsheets, grade calculations and thesis formatting, with no sign-up and files processed in the browser where possible."
+source_url: "https://novip.site/"
+category: "Education"
+tags:
+  - "open-source"
+  - "privacy"
+  - "web-app"
+icon_url: "https://novip.site/apple-touch-icon.png"
+markdown: "## Details\n\nNOVIP (short for \"No VIP\") is a free web toolbox made for university students in China, with about 100 tools: PDF page numbers, merging and splitting, ID and application photo sizing, image compression and OCR, grade and GPA calculators, Excel merging, thesis formatting checks, a mistake notebook for revision and study timers. Files are processed in the browser wherever the tool allows it, and downloads carry no watermark.\n\n- Runs on: Web (Chinese and English interface), plus a WeChat mini program\n- Maker: Steven Gong, a university student\n- Open source: a public source snapshot of the site is on GitHub under the MIT license\n\n## Pricing\n\nFree, with no account and no paid tier.\n\n## Links\n\n- Website: <https://novip.site/>\n- English version: <https://novip.site/en>\n- Repository: <https://github.com/stevengongqwe-code/novip-open>\n"
+updated_at: "2026-12-17 10:00"
