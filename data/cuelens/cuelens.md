@@ -1,11 +1,15 @@
 ## Details
 
-CueLens is a floating Picture-in-Picture (PiP) teleprompter and 4K creator studio camera for iPhone. Float a crisp scrolling script directly over TikTok, Instagram Reels, YouTube, CapCut, Zoom, or the native camera, pace scripts automatically with on-device Apple Speech voice-follow, control playback hands-free with AirPods or Bluetooth remotes, and export 4K videos with auto-synced burn-in captions or .SRT files.
+CueLens is a teleprompter for iPhone that floats a scrolling script in Picture-in-Picture over other apps, such as TikTok, Instagram, YouTube, Zoom or the iPhone camera. Scrolling can follow the speaker's voice using on-device speech recognition, and playback can be controlled with AirPods or a Bluetooth remote. Its own camera records in 4K and can burn captions into the video or export them as an .SRT file.
 
 - Runs on: iOS (iPhone)
-- Pricing: Freemium; Lifetime Pro one-time in-app purchase ($0.00 limited-time free promo through Dec 17, 2026, regular $69.99)
+- Maker: Xiuyun Chen, an independent developer
+
+## Pricing
+
+Freemium. Free download; Pro costs $4.99 a week or $39.99 a year, or a one-time lifetime purchase.
 
 ## Links
 
-- Product: <https://cuelens.pages.dev/>
+- Website: <https://cuelens.pages.dev/>
 - App Store: <https://apps.apple.com/us/app/cuelens-floating-teleprompter/id6846530198>
