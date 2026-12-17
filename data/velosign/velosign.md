@@ -1,11 +1,15 @@
 ## Details
 
-VeloSign is a 100% on-device PDF signer, smart form filler, document scanner, and Wi-Fi computer transfer utility for iPhone. Create handwritten, 24-font calligraphic, or camera-scanned transparent signatures, fill forms with 1-tap reusable autofill profiles, move PDFs between iPhone and Mac/PC over local Wi-Fi, and generate tamper-evident SHA-256 completion certificates with zero cloud uploads.
+VeloSign is an iPhone app for signing and filling PDFs on the device. Signatures can be drawn, typed in one of 24 fonts or scanned from paper; it detects form fields, keeps reusable autofill profiles, transfers PDFs to and from a computer over the local Wi-Fi network, and adds a SHA-256 certificate of completion to signed documents. The site says files are not uploaded to a cloud.
 
 - Runs on: iOS (iPhone)
-- Pricing: Freemium; Lifetime Pro one-time in-app purchase ($0.00 limited-time free promo through Dec 17, 2026, regular $49.99)
+- Maker: Xiuyun Chen, an independent developer
+
+## Pricing
+
+Freemium. Free download; Pro costs $4.99 a week or $29.99 a year, or a one-time lifetime purchase.
 
 ## Links
 
-- Product: <https://velosign.pages.dev/>
+- Website: <https://velosign.pages.dev/>
 - App Store: <https://apps.apple.com/us/app/velosign-fill-sign-pdf/id6846526528>
