@@ -1,0 +1,12 @@
+name: "Refto"
+description: "Mac library for collected references (images, videos, PDFs and web pages) that finds items by what they show and say, with AI that runs on the Mac and a browser extension to save from the web."
+source_url: "https://refto.one/"
+category: "Design & Media"
+tags:
+  - "mac-app"
+  - "ai-powered"
+  - "screenshots"
+  - "privacy"
+icon_url: "https://icons.duckduckgo.com/ip3/refto.one.ico"
+markdown: "## Details\n\nRefto keeps the references a person collects in one library on the Mac: images, videos, audio, PDFs, documents and web pages. Search finds items by the words in them, by what they show and by what they say, or by a dropped picture, with AI models that run on the Mac. A browser extension (Chrome, Edge, Arc, Brave, Safari) saves posts, pins and page regions with their source. AI agents can read the library through a local MCP bridge, with write access behind a separate switch.\n\n- Runs on: macOS 15 or later, Apple silicon; a Windows version is in development\n- Maker: hehehai, who also makes the ActNow apps\n- The site also has Explore, a free gallery of website design references\n\n## Pricing\n\nFree for 15 days, then a one-time licence: $12.99 for 2 Macs or $16.99 for 3 Macs at the early-bird price ($18.99 and $24.99 regular).\n\n## Links\n\n- Website: <https://refto.one/>\n- Pricing: <https://refto.one/pricing>\n- Docs for AI agents: <https://refto.one/app/docs/for-agents>\n"
+updated_at: "2026-12-17 10:00"
