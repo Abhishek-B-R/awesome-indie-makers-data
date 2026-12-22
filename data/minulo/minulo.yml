@@ -1,8 +1,11 @@
 name: "minulo"
-description: "Blocks short-form video feeds on phones and Mac."
-source_url: "https://minulo.app/"
+description: "App for iPhone, Android and Mac that hides Instagram Reels, YouTube Shorts and other short-video feeds while messages, search and regular videos keep working."
+source_url: "https://minulo.app/en/"
 category: "Productivity"
-tags: []
+tags:
+  - "freemium"
+  - "apple-devices"
+  - "social-media"
 icon_url: "https://icons.duckduckgo.com/ip3/minulo.app.ico"
-markdown: "## Links\n\n- Website: <https://minulo.app/>\n"
-updated_at: "2026-12-07 17:26"
+markdown: "## Details\n\nminulo is an app for iPhone, Android and Mac that hides Instagram Reels, YouTube Shorts and other short-video feeds. On iPhone and Android it opens 10 social networks inside the app, including Instagram, YouTube, TikTok, X, Facebook and Reddit, with the short-video feeds hidden, while messages, search and regular videos keep working. The Mac app hides Reels and Shorts in Safari and Chrome.\n\n- Runs on: iOS 16.4 or later (iPhone), Android, macOS\n- Maker: Ayumu Kitabayashi, an independent developer\n\n## Pricing\n\nFreemium. You can hide the feeds for free. Pro adds a sleep mode, scheduled blocks, a daily limit and longer blocks, and costs $9.99 a month or $39.99 a year in the US.\n\n## Links\n\n- Website: <https://minulo.app/en/>\n- App Store: <https://apps.apple.com/us/app/id6809352229>\n- Google Play: <https://play.google.com/store/apps/details?id=app.feedminus>\n"
+updated_at: "2026-12-22 15:00"
