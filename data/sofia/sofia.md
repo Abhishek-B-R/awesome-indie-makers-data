@@ -1,6 +1,6 @@
 ## Overview
 
-An indie maker can use photos from a project to draft social updates with AI, review the copy and schedule posts across networks from one calendar.
+Sofia drafts social posts from photos with AI. The user reviews the copy and schedules posts to Instagram, Facebook, X, TikTok and LinkedIn from one calendar.
 
 ## Pricing
 
