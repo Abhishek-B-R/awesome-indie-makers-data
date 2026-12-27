@@ -4,7 +4,7 @@ Starlantern Printables is a digital library of 101 illustrated 300 DPI watercolo
 
 - Runs on: Web storefront delivering instant 300 DPI digital PDF downloads (nothing mailed)
 - Scope: Personal family and single-classroom home printing across 4 collections (World History & Inventions, Nature & Science, Eastern Mythology, Ancient Poetry & Art)
-- Maker: Independent maker team (DeepFundAI)
+- Maker: DeepFundAI
 
 ## Pricing
 
