@@ -1,0 +1,10 @@
+name: "RFP IQ"
+description: "RFP compliance matrix for E-Rate vendors, with a free Excel checklist."
+source_url: "https://rfpiq.ai/"
+category: "Finance & Business"
+tags:
+  - "web-app"
+  - "freemium"
+icon_url: "https://icons.duckduckgo.com/ip3/rfpiq.ai.ico"
+markdown: "## Details\n\nRFP IQ turns an E-Rate district bid PDF or pasted text into a compliance checklist and identifies pricing cells affected by addenda. The checklist can be downloaded as an Excel file.\n\n## Pricing\n\nThe Excel checklist is free, with no account or email required. Optional human bid review costs $149 once for up to three project packs; packs expire after 180 days.\n\n## Links\n\n- Website: <https://rfpiq.ai/>\n"
+updated_at: "2026-12-28 02:10"
