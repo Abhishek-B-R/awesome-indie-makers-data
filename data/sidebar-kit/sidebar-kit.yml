@@ -1,0 +1,10 @@
+name: "Sidebar Kit"
+description: "Small Google Workspace add-ons for Sheets, Docs, Slides, Forms and Gmail, each doing one job from the sidebar."
+source_url: "https://sidebarkit.com/"
+category: "Productivity"
+tags:
+  - "freemium"
+  - "web-app"
+icon_url: "https://icons.duckduckgo.com/ip3/sidebarkit.com.ico"
+markdown: "## Details\n\nSidebar Kit is a set of small Google Workspace add-ons. Each one opens in the sidebar, works only on the file or email you have open, and does one job. Ten are on the Google Workspace Marketplace now, including:\n\n- Tidy Rows (Sheets): remove duplicates, fuzzy-match messy names, split and merge columns, with a preview before changes land.\n- Markdown Bridge (Docs): copy clean Markdown out of a Doc and paste Markdown back in as a formatted Doc.\n- Change Log (Sheets): a searchable log of every edit with old and new values, plus snapshots you can restore.\n- Linked Dropdowns (Sheets): dependent dropdown lists built from a table, no formulas.\n- Template Drawer (Gmail): reply templates with fill-in blanks inside Gmail.\n\nThe rest of the live set covers Forms (response alerts, PDF certificates), Docs and Slides translation, text cleanup and Calendar events from sheet rows.\n\n## Pricing\n\nEvery add-on has a free plan with a monthly allowance, no card. Pro for one add-on is $6 a month, $39 a year or $79 once; all add-ons are $99 a year.\n\n## Links\n\n- Website: <https://sidebarkit.com/>\n"
+updated_at: "2026-12-28 12:02"
