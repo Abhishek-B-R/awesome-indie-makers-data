@@ -1,0 +1,10 @@
+name: "DailyVox"
+description: "Free voice journal for iPhone and Android. You talk, the phone transcribes it. No account, no server, and you can seal entries until next year."
+source_url: "https://getdailyvox.com/?utm_source=awesome-indie-makers-data&utm_medium=listing"
+category: "Productivity"
+tags:
+  - "privacy"
+  - "apple-devices"
+icon_url: "https://icons.duckduckgo.com/ip3/getdailyvox.com.ico"
+markdown: "## Overview\n\nDailyVox is a voice journal for iPhone, iPad and Android. You talk, and the phone writes the entry down. Transcription runs on the device, so there is no account, no server and nothing to sync unless you turn on iCloud. On Android the app requests no internet permission at all. You can seal an entry for a month, a year or a date you pick, keep one mood a day in a year calendar, and ask questions of your own journal.\n\n- Runs on: iPhone, iPad and Android (13 or newer)\n- Source: the app code is on GitHub under MIT; the Twin engine is proprietary\n- Maker: Karthikeyan NG\n\n## Pricing\n\nFree.\n\n## Links\n\n- Website: <https://getdailyvox.com/?utm_source=awesome-indie-makers-data&utm_medium=listing>\n- App Store: <https://apps.apple.com/app/id6760454642>\n- Google Play: <https://play.google.com/store/apps/details?id=com.dailyvox.app>\n"
+updated_at: "2026-12-28 10:00"
