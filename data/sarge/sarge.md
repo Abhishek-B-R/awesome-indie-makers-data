@@ -12,5 +12,5 @@ Free to download with a first task to try. Then $9 a month, $29 a year (7-day fr
 
 ## Links
 
-- Website: <https://sargealarm.com/?utm_source=ever-works>
+- Website: <https://sargealarm.com/>
 - App Store: <https://apps.apple.com/app/id6843631988>
