@@ -10,4 +10,4 @@ Free.
 
 ## Links
 
-- Website: <https://newtkit.com/?utm_source=ever-works>
+- Website: <https://newtkit.com/>
