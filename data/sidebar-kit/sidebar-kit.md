@@ -16,4 +16,4 @@ Every add-on has a free plan with a monthly allowance, no card. Pro for one add-
 
 ## Links
 
-- Website: <https://sidebarkit.com/?utm_source=ever-works>
+- Website: <https://sidebarkit.com/>
