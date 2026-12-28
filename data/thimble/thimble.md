@@ -12,5 +12,5 @@ Store Locator has a free plan for up to 3 stores. Paid plans are billed through 
 
 ## Links
 
-- Website: <https://thimbleapps.com/?utm_source=ever-works>
+- Website: <https://thimbleapps.com/>
 - Shopify App Store: <https://apps.shopify.com/thimble-store-locator>
