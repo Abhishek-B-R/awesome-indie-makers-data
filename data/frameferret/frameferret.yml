@@ -1,0 +1,9 @@
+name: "FrameFerret"
+description: "Mac app that imports photos and videos from compatible Sony cameras over Wi-Fi."
+source_url: "https://frameferret.acgao.com/"
+category: "Design & Media"
+tags:
+  - "mac-app"
+  - "desktop-app"
+markdown: "## Details\n\nFrameFerret imports photos and videos from Sony cameras that support PC Remote to a Mac over the local network, while the card stays in the camera. Files go to Apple Photos or to a folder sorted by capture date.\n\n- Imports everything, from a start date, or only the days you select\n- RAW, JPEG, HEIF and video, with RAW and JPEG pairs stacked in Apple Photos\n- Keeps an import history to reduce repeated transfers, and marks uncertain matches for review\n- A camera already set up over Wi-Fi can also import over USB\n- Runs on: macOS 15.6 or later\n- Maker: ACGAO, an independent software studio in the United States\n\n## Pricing\n\n$12 once, after a 30-day trial.\n\n## Links\n\n- Website: <https://frameferret.acgao.com/>\n- Mac App Store: <https://apps.apple.com/us/app/frameferret/id6817836485>\n"
+updated_at: "2026-12-29 08:12"
