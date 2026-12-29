@@ -1,0 +1,11 @@
+name: "VelvetSeal"
+description: "Zero-backend wax-sealed digital keepsake letter studio with recipient-timezone midnight countdown locks and printable A5 or 4x6 QR postcard PDFs. Free Local Preview with zero signup."
+source_url: "https://seal.deepfundai.com/"
+category: "Communication"
+tags:
+  - "privacy"
+  - "web-app"
+  - "scheduling"
+icon_url: "https://icons.duckduckgo.com/ip3/seal.deepfundai.com.ico"
+markdown: "## Overview\n\nVelvetSeal creates wax-sealed digital keepsake letters that stay sealed until a recipient-timezone date (such as New Year midnight) and exports printable A5 or 4x6 QR keepsake postcard PDFs. Text letters are encoded directly inside the `#v1` URL hash so notes never sit on a server.\n\n## Pricing\n\nCurrently open as a Free Local Preview with zero ads, zero cookies, and no signup (checkout disabled).\n\n## Links\n\n- Website: <https://seal.deepfundai.com/>\n\n© 2026 DeepFundAI · Original Work. All rights reserved.\n"
+updated_at: "2026-12-29 01:32"
