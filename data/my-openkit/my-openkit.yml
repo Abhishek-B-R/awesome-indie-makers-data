@@ -1,0 +1,9 @@
+name: "My OpenKit"
+description: "iPhone and iPad app that extracts single files from ZIP, RAR and 7z archives, with a free ZIP viewer in the browser."
+source_url: "https://inspirationlab.pengyifan-kiko.chatgpt.site/openkit"
+category: "Productivity"
+tags:
+  - "apple-devices"
+  - "privacy"
+markdown: "## Details\n\nMy OpenKit opens an archive on an iPhone or iPad, filters it by name or type and extracts only the files you pick. It works offline and needs no account.\n\n- Reads ZIP and common unencrypted, single-volume RAR, RAR5 and 7z archives, and creates ZIP files\n- Compares two text or JSON files, and masks emails, phone numbers and similar details in a text before sharing\n- Previews saved HTML reports and searches JSON files\n- The free web viewer lists and searches the contents of an unencrypted ZIP under 4 GiB, without uploading it\n- Runs on: iOS 17 or iPadOS 17 or later\n- Maker: YIFAN (InspirationLab)\n\n## Pricing\n\nThe web viewer is free. The app is a paid download, $0.99 on the US App Store, with 10 extract or create operations a month. Pro is optional at $0.99 a month or $9.99 a year.\n\n## Links\n\n- Website: <https://inspirationlab.pengyifan-kiko.chatgpt.site/openkit>\n- App Store: <https://apps.apple.com/us/app/my-openkit/id6823619781>\n"
+updated_at: "2026-12-29 08:12"

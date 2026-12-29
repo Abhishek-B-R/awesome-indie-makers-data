@@ -1,0 +1,9 @@
+name: "CoreView"
+description: "IP camera viewer for Mac, iPhone, iPad, Apple TV and Vision Pro, with ONVIF, RTSP and UniFi Protect support."
+source_url: "https://coreview.acgao.com/"
+category: "Other Software"
+tags:
+  - "mac-app"
+  - "apple-devices"
+markdown: "## Details\n\nCoreView shows live IP cameras on Apple devices, one at a time or as a camera wall, and from the menu bar on a Mac. It connects to ONVIF, RTSP, UniFi Protect and Rhombus cameras; cloud-only cameras need a different setup.\n\n- Groups, folders and shared Spaces that sync a camera setup between devices\n- Remote viewing through an encrypted connection to a device left at home, without opening a router port\n- Snapshots, recordings and, in beta, actions on camera events\n- Continuous recording stays with your existing recorder\n- Maker: ACGAO, an independent software studio in the United States\n\n## Pricing\n\nFree to try, with local streams limited to five minutes at a time. A home license is $15 once per device. Organizations pay a yearly price per screen.\n\n## Links\n\n- Website: <https://coreview.acgao.com/>\n- App Store: <https://apps.apple.com/us/app/coreview-for-ip-cameras/id6767356494>\n"
+updated_at: "2026-12-29 08:12"

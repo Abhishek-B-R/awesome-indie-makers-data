@@ -1,0 +1,9 @@
+name: "Lappr"
+description: "iPhone and iPad app that counts swimming laps with the front camera from the pool deck."
+source_url: "https://lappr.app/"
+category: "Other Software"
+tags:
+  - "freemium"
+  - "apple-devices"
+markdown: "## Details\n\nLappr counts swimming laps with the camera of an iPhone or iPad placed at the end of the lane, so no watch is needed. A lap is counted on each return to the wall, and missed or doubled laps can be corrected afterwards.\n\n- Preset pool lengths of 25 yards, 25 meters and 50 meters, or a custom length\n- Distance and time goals, splits and pace\n- Sends workouts to Apple Health or Strava, and exports FIT and JSON files\n- Lap counting runs on the device and sends no video to a server\n- Runs on: iOS 18 or iPadOS 18 or later\n- Maker: ACGAO, an independent software studio in the United States\n\n## Pricing\n\nThe first three workouts are free. After that a lifetime upgrade is $19 once.\n\n## Links\n\n- Website: <https://lappr.app/>\n- App Store: <https://apps.apple.com/us/app/lappr/id6816432537>\n"
+updated_at: "2026-12-29 08:12"

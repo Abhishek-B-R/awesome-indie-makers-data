@@ -1,0 +1,9 @@
+name: "Smokable"
+description: "Barbecue planner and temperature recorder for Apple devices and the web, with support for Wi-Fi grills."
+source_url: "https://smokable.app/"
+category: "Other Software"
+tags:
+  - "apple-devices"
+  - "web-app"
+markdown: "## Details\n\nSmokable plans a smoke back from the serving time and records temperatures, notes and photos while it runs. Its servers keep recording from a linked grill or thermometer when the app is closed, and send alerts. It is in early access: a Mac download, a TestFlight beta and a web version, not yet on the App Store.\n\n- Pit Boss Wi-Fi grills are supported; Traeger, Camp Chef, Inkbird, ThermoWorks Cloud and FireBoard Cloud are in beta\n- Planning, notes and photos work without a connected grill\n- Can change the grill temperature, and never starts a grill remotely\n- Compares up to four smokes\n- Maker: ACGAO, an independent software studio in the United States\n\n## Pricing\n\nFree during early access. A lifetime license will cost $19 for a limited time after that.\n\n## Links\n\n- Website: <https://smokable.app/>\n- TestFlight beta: <https://testflight.apple.com/join/XNn2KSBy>\n"
+updated_at: "2026-12-29 08:12"
