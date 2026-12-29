@@ -1,0 +1,9 @@
+name: "ShowShark Studio"
+description: "Mac media server that streams production footage such as BRAW, R3D, ProRes and MXF to Apple devices."
+source_url: "https://showshark.app/studio/"
+category: "Design & Media"
+tags:
+  - "mac-app"
+  - "apple-devices"
+markdown: "## Details\n\nShowShark Studio is a media server for the Mac that indexes video libraries and streams them to the free ShowShark player on iPhone, iPad, Apple TV, Mac and Vision Pro. The Mac has to stay on while streaming.\n\n- BRAW, R3D, ProRes, DNxHD, CineForm and MXF; ARRIRAW files are not decoded\n- Sources: local drives, SMB or NAS shares, S3, Dropbox, WebDAV and SFTP\n- Search by codec, frame rate, color space, camera and lens where the metadata exists\n- Left, right or mono monitoring when one channel carries timecode\n- Server runs on: macOS 14 or later\n- Maker: ACGAO, an independent software studio in the United States\n\n## Pricing\n\nStudio is $499 once, with one year of updates. ShowShark Home, the edition for personal libraries, is $99 once.\n\n## Links\n\n- Website: <https://showshark.app/studio/>\n- Player on the App Store: <https://apps.apple.com/us/app/showshark-stream-your-media/id6757886737>\n"
+updated_at: "2026-12-29 08:12"
