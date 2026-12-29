@@ -1,0 +1,9 @@
+name: "NetVerus"
+description: "Network scanner for iPhone, iPad and Mac that maps local devices and compares visits, in public beta."
+source_url: "https://netverus.com/"
+category: "Other Software"
+tags:
+  - "apple-devices"
+  - "mac-app"
+markdown: "## Details\n\nNetVerus scans a local network from an iPhone, iPad or Mac, maps the devices it finds and compares each scan with a saved baseline. It is aimed at technicians who look after several client sites. It is in public beta through TestFlight, and its site marks the full release as coming soon.\n\n- Discovery over ARP, mDNS, SSDP, ONVIF, RTSP, SNMP, SMB, TLS and NetBIOS\n- Scans organized by client, site and network\n- PDF reports for the client\n- Encrypted vault for site credentials\n- Maker: ACGAO, an independent software studio in the United States\n\n## Pricing\n\nPro is $19 a month or $190 a year per technician, after a 14-day trial without a card.\n\n## Links\n\n- Website: <https://netverus.com/>\n- TestFlight beta: <https://testflight.apple.com/join/KXtEzPsC>\n"
+updated_at: "2026-12-29 08:12"
