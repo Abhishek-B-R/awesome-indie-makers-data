@@ -1,0 +1,9 @@
+name: "Kinlumis"
+description: "Live camera access for families of pet care, childcare and church nursery locations, in public beta."
+source_url: "https://kinlumis.com/"
+category: "Other Software"
+tags:
+  - "apple-devices"
+  - "web-app"
+markdown: "## Details\n\nKinlumis lets a dog daycare, childcare center or church nursery share live views of its own IP cameras with families, who watch in a browser through a link or QR code. An Apple TV, Mac, iPad or iPhone on site relays the video. It is in public beta through TestFlight, with the launch announced for January 2027.\n\n- The location chooses which cameras are shared and during which hours\n- Passcodes for shared links, and a privacy pause on the Professional plan\n- Video only: no sound, and no recording in the cloud\n- Maker: ACGAO, an independent software studio in the United States\n\n## Pricing\n\n14-day free trial. Starter is $59 a month per location for 4 cameras and 2,500 streaming hours. Professional is $119 a month for 16 cameras and 10,000 hours.\n\n## Links\n\n- Website: <https://kinlumis.com/>\n- TestFlight beta: <https://testflight.apple.com/join/ADpAdXm9>\n"
+updated_at: "2026-12-29 08:12"
