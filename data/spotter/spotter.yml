@@ -1,0 +1,10 @@
+name: "Spotter"
+description: "Finds posts where people ask for a product like yours on Hacker News, Bluesky, GitHub issues and forums, scores buying intent and drafts a reply you post yourself."
+source_url: "https://meetspotter.com/"
+category: "Marketing & SEO"
+tags:
+  - "web-app"
+  - "social-media"
+icon_url: "https://icons.duckduckgo.com/ip3/meetspotter.com.ico"
+markdown: "## Details\n\nSpotter watches public conversations for people who are asking for, comparing or complaining about a product like yours. It searches Hacker News, Lemmy, public Discourse forums, GitHub issues, Stack Exchange, Bluesky and Reddit threads found through Google search, with X on the Agency plan.\n\nEach post gets a relevance and buying-intent score and a drafted reply. You edit the reply and post it from your own account (one click on Bluesky, copy and open elsewhere). Nothing is posted without your approval, and Spotter never uses its own accounts.\n\nThere are also free tools with no signup, such as a Hacker News lead finder and a Bluesky lead finder.\n\n- Runs on: web\n\n## Pricing\n\nStarter $39, Growth $99 and Agency $199 a month, with a 7-day free trial and no card.\n\n## Links\n\n- Website: <https://meetspotter.com/>\n- Free Hacker News lead finder: <https://meetspotter.com/tools/hacker-news-lead-finder>\n"
+updated_at: "2026-12-30 12:00"
