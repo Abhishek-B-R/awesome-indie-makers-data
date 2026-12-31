@@ -1,0 +1,9 @@
+name: "Folia for Mac"
+description: "Markdown editor for Mac that opens notes in place and can keep a note floating above other apps."
+source_url: "https://www.foliapad.com/"
+category: "Productivity"
+tags:
+  - "desktop-app"
+  - "mac-app"
+markdown: "## Details\n\nFolia opens a folder of plain files, including an existing Obsidian vault. You can edit Markdown offline without an account and press Space in Finder to preview a saved note with Quick Look.\n\n- Keep a note above other apps during a call.\n- Open a PDF alongside your notes.\n- Requires macOS 14 or later and Apple silicon.\n\n## Pricing\n\nThree-day trial, then a one-time purchase for editing on up to three of your own Macs.\n\n## Links\n\n- Website: <https://www.foliapad.com/>\n- Download: <https://www.foliapad.com/download>\n- License terms: <https://www.foliapad.com/terms>\n"
+updated_at: "2026-12-30 11:09"
