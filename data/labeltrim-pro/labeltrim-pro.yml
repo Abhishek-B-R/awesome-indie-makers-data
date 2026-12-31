@@ -1,0 +1,11 @@
+name: "LabelTrim Pro"
+description: "Crops mixed US Letter and A4 shipping label PDFs to 4x6 inch thermal labels locally in the browser with zero file uploads. Five watermark-free single-label exports a day are free; a one-time Lifetime Pro license adds merged batches and 4x6 SKU pick lists."
+source_url: "https://labeltrim.deepfundai.com/"
+category: "Productivity"
+tags:
+  - "freemium"
+  - "web-app"
+  - "privacy"
+icon_url: "https://icons.duckduckgo.com/ip3/labeltrim.deepfundai.com.ico"
+markdown: "## Details\n\nLabelTrim Pro is a browser-based PDF cropper for online sellers who print on 4x6 thermal label printers such as Rollo, MUNBYN, and Zebra. It crops US Letter and A4 shipping PDFs down to 4x6 inch vector labels, strips packing slips, stamps bottom SKU notes, and builds 4x6 summary pick lists. All processing runs locally in browser memory with zero file uploads.\n\nIndependent tool; not affiliated with Etsy, eBay, Poshmark, Vinted, Shopify, USPS, UPS, FedEx, Royal Mail, Rollo, MUNBYN, or Zebra.\n\n## Pricing\n\n- Free tier: 5 watermark-free single-label 4x6 exports per day with no account required\n- Lifetime Pro: one-time $14.99 early bird ($19 standard, no subscription) for merged batches of up to 200 labels, SKU footer notes, and 4x6 pick lists. It is refunded within 14 days if a label doesn't fit or scan\n\n## Links\n\n- Website: <https://labeltrim.deepfundai.com/>\n- Technical Guide: <https://gist.github.com/lsustc/2870c0229131570d073d8da8ee17b104>\n"
+updated_at: "2026-12-31 08:12"
