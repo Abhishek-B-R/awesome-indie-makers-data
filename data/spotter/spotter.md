@@ -10,7 +10,7 @@ There are also free tools with no signup, such as a Hacker News lead finder and 
 
 ## Pricing
 
-Starter $39, Growth $99 and Agency $199 a month, with a 7-day free trial and no card.
+Starter $39, Growth $99 and Agency $199 a month, with a 3-day free trial that needs a card.
 
 ## Links
 
