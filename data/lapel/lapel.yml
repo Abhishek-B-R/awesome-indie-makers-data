@@ -1,0 +1,10 @@
+name: "Lapel"
+description: "AI professional and LinkedIn headshots from one selfie. It edits your real photo instead of training a model, and packs are paid once with no subscription."
+source_url: "https://lapelshot.com/"
+category: "AI Tools"
+tags:
+  - "image-generation"
+  - "web-app"
+icon_url: "https://icons.duckduckgo.com/ip3/lapelshot.com.ico"
+markdown: "## Details\n\nLapel makes professional headshots from a single selfie in the browser. Instead of training a model on a set of photos, it edits your real photo (backdrop, light and clothing) and is instructed to keep your face. There are 28 styles, plus pages with guidance for 30 professions such as doctors, lawyers and realtors.\n\nThe selfie is deleted within 24 hours and results are kept for 30 days. The site also has free LinkedIn tools: a banner maker, a profile picture maker, a headline generator and an email signature generator.\n\n- Runs on: web\n\n## Pricing\n\nOne free watermarked headshot per account. Packs are $12 for 15, $25 for 50 and $45 for 120 headshots, paid once with no subscription.\n\n## Links\n\n- Website: <https://lapelshot.com/>\n- Free LinkedIn tools: <https://lapelshot.com/tools>\n"
+updated_at: "2026-12-30 12:00"
