@@ -13,6 +13,6 @@ The sample is free to inspect. Full results for custom searches require an email
 
 ## Links
 
-- Free tester: <https://querylatch.noblebag4.chatgpt.site/negative-keyword-tester?src=directory&t=shipping>
-- Pricing: <https://querylatch.noblebag4.chatgpt.site/plans?src=directory&t=shipping>
+- Free tester: <https://querylatch.noblebag4.chatgpt.site/negative-keyword-tester>
+- Pricing: <https://querylatch.noblebag4.chatgpt.site/plans>
 - Free report checker: <https://github.com/not1103/querylatch>
